@@ -1,5 +1,5 @@
-import { concatenation } from "./concatenation";
-import { add } from "./test";
+import { concatenation } from "./concatenation.js";
+import { add } from "./test.js";
 
 const button = document.querySelector('button')!;
 const input = document.querySelector('input')!;
